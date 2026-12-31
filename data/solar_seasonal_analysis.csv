@@ -1,0 +1,25 @@
+city,season,solar_radiation_kwh_m2_day
+Bakersfield,Fall,4.33521098901099
+Bakersfield,Spring,6.394746739130435
+Bakersfield,Summer,8.133823913043477
+Bakersfield,Winter,2.9809477777777778
+Fresno,Fall,4.18197032967033
+Fresno,Spring,6.271983695652175
+Fresno,Summer,8.064405434782609
+Fresno,Winter,2.8158333333333334
+Los Angeles,Fall,4.547467032967033
+Los Angeles,Spring,6.156845652173913
+Los Angeles,Summer,7.868621739130434
+Los Angeles,Winter,3.4346855555555553
+Sacramento,Fall,3.8560989010989015
+Sacramento,Spring,6.248863043478261
+Sacramento,Summer,8.07455652173913
+Sacramento,Winter,2.4662011111111113
+San Diego,Fall,4.280793406593406
+San Diego,Spring,5.602440217391304
+San Diego,Summer,5.972058695652174
+San Diego,Winter,3.313761111111111
+San Francisco,Fall,3.682497802197802
+San Francisco,Spring,5.8733891304347825
+San Francisco,Summer,6.6838173913043475
+San Francisco,Winter,2.6843388888888886
